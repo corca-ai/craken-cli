@@ -19,6 +19,10 @@ archives:
   - formats: [tar.gz]
     name_template: >-
       craken_{{ .Version }}_{{ .Os }}_{{ .Arch }}
+    files:
+      - LICENSE*
+      - README*
+      - THIRD_PARTY_NOTICES.md
 
 checksum:
   name_template: checksums.txt
